@@ -1,0 +1,1 @@
+I think this is a good one: https://teamtreehouse.com/library/Django-basics
