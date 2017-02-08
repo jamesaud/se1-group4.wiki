@@ -140,9 +140,34 @@ Pretty neat!
 **Jumping Inside Containers**
 Let's take a look at the 'jmatcher_django_1' container. It's running on an Image called 'jmatcher_django' (2nd column). How do we know what that images machine state actually looks like? Well, our old friend the Dockerfile that was used to build it is in 'compose/django/Dockerfile-dev'. If you open it up, you'll see the exact commands we used to create the state.
 
+I mentioned containers are kind of like Virtual Machines. Let's jump inside our container and see what it looks like.
 
+Run:
 
+>docker exec -it jmatcher_django_1 /bin/bash
 
+-it: attach our terminal to the container (I think?)
+- /bin/bash: the command we run in the container
+
+Hmm. Something just changed.
+
+>ls
+
+It looks like we are in the same folder. Something is suspicious.
+
+>pwd
+
+The path is different! That's because we are in the django docker container, which is Ubunbtu!
+
+>cd /
+
+>ls
+
+You should see the Ubuntu file system. That's pretty neat. You can make any changes you want without affect the host machine (except to the shared folder).
+
+>exit
+
+Takes us back out.
 
 
 
