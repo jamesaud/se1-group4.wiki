@@ -147,7 +147,7 @@ Run:
 >docker exec -it jmatcher_django_1 /bin/bash
 
 -it: attach our terminal to the container (I think?)
-- /bin/bash: the command we run in the container
+-/bin/bash: the command we run in the container
 
 Hmm. Something just changed.
 
