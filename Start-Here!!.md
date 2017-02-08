@@ -54,6 +54,7 @@ So how do you make a docker image? That's where we use something called a "Docke
 Clone and enter the django project
 
 >git clone https://github.com/jamesaud/se1-group4/
+
 >cd se1-group4/jmatcher
 
 
@@ -110,6 +111,7 @@ Any time you make a change to a model, you need to run 2 commands: 'python manag
 With Docker, we do:
 
 >docker-compose -f dev.yml run django python manage.py makemigrations
+
 >docker-compose -f dev.yml run django python manage.py migrate
 
 **Django Interactive Shell**
