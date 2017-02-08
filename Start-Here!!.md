@@ -10,8 +10,6 @@ Okay, let's get up and running. These are going to be the steps we take:
 
 4. Run the project
 
----
-
 5. Running Commands & Initialize a SuperUser
 
 6. Extra Commands
