@@ -1,0 +1,20 @@
+Download https://github.com/jamesaud/django-starter-app, unzip, and place the folder into jmatcher subfolder of the project. It should be in the same directory as users & templates folder.
+
+Steps to registering the new app in our project:
+
+1. edit the 'apps.py' file and change the name from:
+
+>name = 'YOURPROJECTNAME'.django-starter-app'
+
+also change the class name to something logical, like 'DjangoStarterApp'
+
+to
+
+>>name = 'jmatcher.django-starter-app'
+
+2. Open up 'settings/config/common.py'. You should see a variable calls 'LOCAL_APPS'. Add your newly created app here.
+
+3. Open up 'settings/urls.py'. Provide routing for your app here.
+
+
+(will update this later with more explicit details)
