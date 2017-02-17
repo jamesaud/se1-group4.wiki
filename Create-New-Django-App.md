@@ -6,11 +6,11 @@ Steps to registering the new app in our project:
 
 >name = 'YOURPROJECTNAME'.django-starter-app'
 
-also change the class name to something logical, like 'DjangoStarterApp'
-
 to
 
 >>name = 'jmatcher.django-starter-app'
+
+1.5. edit the class name in 'apps.py'. Change from 'DjangoStarterAppConfig' to whatever you want to name your app.
 
 2. Open up 'settings/config/common.py'. You should see a variable calls 'LOCAL_APPS'. Add your newly created app here.
 
