@@ -10,11 +10,13 @@ to
 
 >>name = 'jmatcher.django-starter-app'
 
-1.5. edit the class name in 'apps.py'. Change from 'DjangoStarterAppConfig' to whatever you want to name your app.
+2. edit the class name in 'apps.py'. Change from 'DjangoStarterAppConfig' to whatever you want to name your app.
 
-2. Open up 'settings/config/common.py'. You should see a variable calls 'LOCAL_APPS'. Add your newly created app here.
+3. Open up 'settings/config/common.py'. You should see a variable calls 'LOCAL_APPS'. Add your newly created app here.
 
-3. Open up 'settings/urls.py'. Provide routing for your app here.
+![](https://ibb.co/jW48GF)
+
+4. Open up 'settings/urls.py'. Provide routing for your app here.
 
 
 (will update this later with more explicit details)
