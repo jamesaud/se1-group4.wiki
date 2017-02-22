@@ -34,4 +34,3 @@ domain:8000/url
 
 in our example case, for me it is localhost:8000/employers
 
-(will update this later with more explicit details)
