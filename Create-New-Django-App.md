@@ -10,11 +10,13 @@ to
 
 >>name = 'jmatcher.django-starter-app'
 
-or to whatever your app name will be. Here's an example of changing 'django-starter-app' to 'employers':
-
-<a href="https://ibb.co/ic6AVa"><img src="https://preview.ibb.co/kZZKOv/employers.png" alt="employers" border="0" /></a>
+or to whatever your app name will be.  
 
 2. edit the class name in 'apps.py'. Change from 'DjangoStarterAppConfig' to whatever you want to name your app.
+
+Here's an example of steps 1 and 2, and changing the app from 'django-starter-app' to 'employers':
+
+<a href="https://ibb.co/ic6AVa"><img src="https://preview.ibb.co/kZZKOv/employers.png" alt="employers" border="0" /></a>
 
 3. Open up 'settings/config/common.py'. You should see a variable calls 'LOCAL_APPS'. Add your newly created app here.
 
