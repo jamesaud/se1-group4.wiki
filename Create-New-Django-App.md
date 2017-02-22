@@ -14,7 +14,7 @@ to
 
 3. Open up 'settings/config/common.py'. You should see a variable calls 'LOCAL_APPS'. Add your newly created app here.
 
-![](https://ibb.co/jW48GF)
+<a href="https://ibb.co/jW48GF"><img src="https://preview.ibb.co/hCBoGF/Add_To_Local_Apps.png" alt="Add To Local Apps" border="0" /></a>
 
 4. Open up 'settings/urls.py'. Provide routing for your app here.
 
