@@ -8,7 +8,7 @@ Steps to registering the new app in our project:
 
 to
 
->>name = 'jmatcher.django-starter-app'
+>name = 'jmatcher.django-starter-app'
 
 or to whatever your app name will be.  
 
