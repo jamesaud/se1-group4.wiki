@@ -30,6 +30,8 @@ Here's an example of steps 1 and 2, and changing the app from 'django-starter-ap
 You can now visit the index page of your app, available at:
 
 
-domain:8000/
+domain:8000/url
+
+in our example case, for me it is localhost:8000/employers
 
 (will update this later with more explicit details)
