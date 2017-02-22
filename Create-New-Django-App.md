@@ -24,5 +24,12 @@ Here's an example of steps 1 and 2, and changing the app from 'django-starter-ap
 
 4) Open up 'settings/urls.py'. Provide routing for your app here.
 
+<a href="https://ibb.co/cB1NbF"><img src="https://preview.ibb.co/ia6oGF/urls.png" alt="urls" border="0" /></a>
+
+
+You can now visit the index page of your app, available at:
+
+
+domain:8000/
 
 (will update this later with more explicit details)
