@@ -2,7 +2,7 @@ Download https://github.com/jamesaud/django-starter-app, unzip, and place the fo
 
 Steps to registering the new app in our project:
 
-1. edit the 'apps.py' file and change the name from:
+1) edit the 'apps.py' file and change the name from:
 
 >name = 'YOURPROJECTNAME'.django-starter-app'
 
@@ -12,17 +12,17 @@ to
 
 or to whatever your app name will be.  
 
-2. edit the class name in 'apps.py'. Change from 'DjangoStarterAppConfig' to whatever you want to name your app.
+2) edit the class name in 'apps.py'. Change from 'DjangoStarterAppConfig' to whatever you want to name your app.
 
 Here's an example of steps 1 and 2, and changing the app from 'django-starter-app' to 'employers':
 
 <a href="https://ibb.co/ic6AVa"><img src="https://preview.ibb.co/kZZKOv/employers.png" alt="employers" border="0" /></a>
 
-3. Open up 'settings/config/common.py'. You should see a variable calls 'LOCAL_APPS'. Add your newly created app here.
+3) Open up 'settings/config/common.py'. You should see a variable calls 'LOCAL_APPS'. Add your newly created app here.
 
 <a href="https://ibb.co/jW48GF"><img src="https://preview.ibb.co/hCBoGF/Add_To_Local_Apps.png" alt="Add To Local Apps" border="0" /></a>
 
-4. Open up 'settings/urls.py'. Provide routing for your app here.
+4) Open up 'settings/urls.py'. Provide routing for your app here.
 
 
 (will update this later with more explicit details)
