@@ -18,11 +18,11 @@ Here's an example of steps 1 and 2, and changing the app from 'django-starter-ap
 
 <a href="https://ibb.co/ic6AVa"><img src="https://preview.ibb.co/kZZKOv/employers.png" alt="employers" border="0" /></a>
 
-3) Open up 'settings/config/common.py'. You should see a variable calls 'LOCAL_APPS'. Add your newly created app here.
+3) Open up 'config/settings/common.py'. You should see a variable calls 'LOCAL_APPS'. Add your newly created app here.
 
 <a href="https://ibb.co/jW48GF"><img src="https://preview.ibb.co/hCBoGF/Add_To_Local_Apps.png" alt="Add To Local Apps" border="0" /></a>
 
-4) Open up 'settings/urls.py'. Provide routing for your app here.
+4) Open up 'config/settings/urls.py'. Provide routing for your app here.
 
 <a href="https://ibb.co/cB1NbF"><img src="https://preview.ibb.co/ia6oGF/urls.png" alt="urls" border="0" /></a>
 
